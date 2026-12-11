@@ -1,4 +1,5 @@
-# Codebase File Helper Scripts
+# L . A . T
+*Local Agent Toolset*
 
 These PowerShell scripts help inspect source files without running the target files. They read file contents as text and print a summary, a selected line range, or keyword matches.
 
