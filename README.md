@@ -5,6 +5,7 @@ These PowerShell scripts help inspect source files without running the target fi
 <p align="center">
   <img width="500" height="500" alt="Screenshot 2026-05-30 003249" src="https://github.com/NickFran/L.A.T/blob/main/Irelevant_Images/2.png" />
 </p>
+
 ## 1. `summarizeFile.ps1`
 
 Prints the target file's full path, byte size, line count, and first 50 lines with line numbers. It reads the whole file to calculate the line count, but only displays the first 50 lines.
